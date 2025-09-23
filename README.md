@@ -22,3 +22,5 @@
 -Dificultad para mantener y escalar proyectos → ofrece estructura modular y herramientas como Vue Router o Pinia.
 
 -Migraciones complicadas → se puede adoptar de forma progresiva, poco a poco.
+
+IDEA:Creacion de ruleta de trivia
